@@ -8,7 +8,7 @@ To address the challenge, we initially gathered data on 24 different stocks from
 * Data Preprocessing:
 Python was used to clean the dataset, removing any discrepancies and ensuring it was in a suitable format for analysis.
 * Data Visualization:
-We leveraged the preprocessed data to generate Power BI reports for each sector. These reports allowed us to visualize and compare the performance of different stocks within each sector.
+We leveraged the preprocessed data to generate Power BI and Tableau reports for each sector. These reports allowed us to visualize and compare the performance of different stocks within each sector.
 * Metric Calculation:
 Using Python, we calculated various metrics such as average daily return, average risk, annualized risk, annualized return, cumulative return, and Sharpe ratio. These metrics formed the basis for our investment decision-making process.
 * Portfolio Selection:
